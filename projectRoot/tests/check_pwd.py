@@ -13,6 +13,8 @@ def check_pwd(s: str) -> bool:
         return False
     if not any(c.isupper() for c in s):
         return False
+    if not any(c.isdigit() for c in s):
+        return False
     return True
 
 
