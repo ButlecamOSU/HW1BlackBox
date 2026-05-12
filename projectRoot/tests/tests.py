@@ -19,6 +19,10 @@ class CheckPwdTests(unittest.TestCase):
 
     def test_for_uppercase(self):
         self.assertFalse(check_pwd("n@ruto123"))
+    
+    def test_for_digit(self):
+        self.assertFalse(check_pwd("milkyW@y"))
+    
 
 if __name__ == "__main__":
     unittest.main()
