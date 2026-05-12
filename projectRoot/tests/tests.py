@@ -14,5 +14,8 @@ class CheckPwdTests(unittest.TestCase):
     def test_above_max_length(self):
         self.assertFalse(check_pwd("Dr@g0nBallZ0123456789"))
 
+    def test_requires_lowercase(self):
+        self.assertFalse(check_pwd("N@RUTO123"))
+
 if __name__ == "__main__":
     unittest.main()
