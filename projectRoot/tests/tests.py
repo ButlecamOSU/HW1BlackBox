@@ -11,6 +11,8 @@ class CheckPwdTests(unittest.TestCase):
     def test_length_below_min(self):
         self.assertFalse(check_pwd("N@ruto1"))
 
+    def test_above_max_length(self):
+        self.assertFalse(check_pwd("Dr@g0nBallZ0123456789"))
 
 if __name__ == "__main__":
     unittest.main()
