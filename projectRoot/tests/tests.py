@@ -17,5 +17,8 @@ class CheckPwdTests(unittest.TestCase):
     def test_requires_lowercase(self):
         self.assertFalse(check_pwd("N@RUTO123"))
 
+    def test_for_uppercase(self):
+        self.assertFalse(check_pwd("n@ruto123"))
+
 if __name__ == "__main__":
     unittest.main()
