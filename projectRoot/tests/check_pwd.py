@@ -9,6 +9,10 @@ def check_pwd(s: str) -> bool:
 def check_pwd(s: str) -> bool:
     if len(s) < 8 or len(s) > 20:
         return False
+    if not any(c.islower() for c in s):
+        return False
     return True
+
+
 
 
