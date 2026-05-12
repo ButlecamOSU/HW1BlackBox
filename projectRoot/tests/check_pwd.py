@@ -6,6 +6,8 @@ def check_pwd(s: str) -> bool:
         return False
     return True
 
+ALLOWEDSYMBOLS = set("~`!@#$%^&*()_+-=")
+
 def check_pwd(s: str) -> bool:
     if len(s) < 8 or len(s) > 20:
         return False
