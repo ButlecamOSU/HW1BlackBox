@@ -26,6 +26,11 @@ class CheckPwdTests(unittest.TestCase):
     def test_for_specific_characters(self):
         self.assertFalse(check_pwd("M1lkyWay"))
         self.assertFalse(check_pwd("M1lkyWay?"))
+        
+    def test_white_space_rejection(self):
+        self.assertFalse(check_pwd("M1lky W@y"))
+        self.assertFalse(check_pwd(" M1lkyW@y"))
+        self.assertFalse(check_pwd("M1lkyW@y "))
 
 if __name__ == "__main__":
     unittest.main()
