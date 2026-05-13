@@ -1,12 +1,20 @@
+"""return the password function test result"""
+
 ALLOWEDSYMBOLS = set("~`!@#$%^&*()_+-=")
 
+
 def is_ascii_lower(c: str) -> bool:
+    """Establish lower case letters as a-z."""
     return 'a' <= c <= 'z'
 
+
 def is_ascii_upper(c: str) -> bool:
+    """Establish upper case letters as A-Z."""
     return 'A' <= c <= 'Z'
 
+
 def check_pwd(s: str) -> bool:
+    """Handles the password checking logic."""
     if any(c.isspace() for c in s):
         return False
 
@@ -29,4 +37,3 @@ def check_pwd(s: str) -> bool:
         return False
 
     return True
-
