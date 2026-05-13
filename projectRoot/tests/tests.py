@@ -31,6 +31,9 @@ class CheckPwdTests(unittest.TestCase):
         self.assertFalse(check_pwd("M1lky W@y"))
         self.assertFalse(check_pwd(" M1lkyW@y"))
         self.assertFalse(check_pwd("M1lkyW@y "))
+        
+    def test_unicode_not_counting_ascii(self):
+        self.assertFalse(check_pwd("Åa1~bbPb"))
 
 if __name__ == "__main__":
     unittest.main()
